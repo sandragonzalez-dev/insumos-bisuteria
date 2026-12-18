@@ -11,7 +11,7 @@
 <body>
     <header>
         <h1>Margarita Triste</h1>
-        <p>Para almas nocturnas y días de sol</p>
+        <p>...Almas nocturnas y días de sol.</p>
         <h2>Insumos de bisutería</h2>
         <nav>
             <a href="#registro">Registro</a>
@@ -20,43 +20,43 @@
     </header>
 
     <main>
-        <p>Ingresar mis insumos, me permite calcular el valor real del producto final.</p>
+        <p>Ingresar mis insumos me permite calcular el valor real del producto final.</p>
 
         <section id="registro">
             <h2>Registro</h2>
-            <h3 class="Categoría">Aretes</h3>
-            <h3 class="Categoría">Collares</h3>
+            <h3 class="materiales">Materiales</h3>
+            <p class="nota-usuario">Ingresa los materiales de las nuevas compras.</p>
             <form id="form-insumo">
                 <label for="codigo">Código</label>
                 <input type="text" id="codigo" name="codigo" required>
                 <label for="nombre">Nombre</label>
                 <input type="text" id="nombre" name="nombre" required>
                 <label for="categoria">Categoría</label>
-                <input type="text" id="categoría" name="categoria" required>
+                <input type="text" id="categoria" name="categoria" required>
                 <label for="cantidad">Cantidad</label>
-                <input type="text" id="cantidad" name="cantidad" required>
+                <input type="number" id="cantidad" min="1" name="cantidad" required>
                 <label for="costo">Costo</label>
-                <input type="text" id="costo" name="costo" required>
-                <label for="precio">Precio</label>
-                <input type="text" id="precio" name="precio" required>
+                <input type="number" id="costo" min="1" name="costo" required>
                 <button type="submit" id="boton-agregar">Agregar</button>
+                <p id="mensaje-form"></p>
             </form>
 
         </section>
-
         <section id="inventario">
             <h2>Inventario</h2>
-            <h3 class="categoría">Aretes</h3>
-            <h3 class="Categoría">Collares</h3>
-            <input type="search">
+            <h3 class="nota-usuario">Búsqueda de materiales</h3>
+            <label for="buscador">Buscar</label>
+            <input type="search" id="buscador">
             <ul id="lista"></ul>
-            <label for="codigo">Código del insumo</label>
-
-
-
         </section>
+         
     </main>
 
+    <footer id="aplicativo">
+        <h2>Aplicativo</h2>
+        <p>Accesorios Margarita Triste. Control de inventario con datos ficticios.</p>
+    </footer>
+    <script src="app.js" defer></script>
 </body>
 
 </html>
