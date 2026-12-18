@@ -6,13 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Insumos Bisutería</title>
     <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="data:,">
 </head>
 
 <body>
     <header>
         <h1>Margarita Triste</h1>
-        <p>...Almas nocturnas y días de sol.</p>
-        <h2>Insumos de bisutería</h2>
+        <p>...Almas nocturnas y días de sol.</p>    
+
         <nav>
             <a href="#registro">Registro</a>
             <a href="#inventario">Inventario</a>
@@ -20,11 +21,12 @@
     </header>
 
     <main>
+        <h2>Insumos de bisutería</h2>
+
         <p>Ingresar mis insumos me permite calcular el valor real del producto final.</p>
 
         <section id="registro">
             <h2>Registro</h2>
-            <h3 class="materiales">Materiales</h3>
             <p class="nota-usuario">Ingresa los materiales de las nuevas compras.</p>
             <form id="form-insumo">
                 <label for="codigo">Código</label>
@@ -35,8 +37,8 @@
                 <input type="text" id="categoria" name="categoria" required>
                 <label for="cantidad">Cantidad</label>
                 <input type="number" id="cantidad" min="1" name="cantidad" required>
-                <label for="costo">Costo</label>
-                <input type="number" id="costo" min="1" name="costo" required>
+                <label for="costo">Costo unitario</label>
+                <input type="number" id="costo" min="10" name="costo" required>
                 <button type="submit" id="boton-agregar">Agregar</button>
                 <p id="mensaje-form"></p>
             </form>
@@ -44,12 +46,12 @@
         </section>
         <section id="inventario">
             <h2>Inventario</h2>
-            <h3 class="nota-usuario">Búsqueda de materiales</h3>
+            <h3 class="nota-usuario">Búsqueda de insumos</h3>
             <label for="buscador">Buscar</label>
             <input type="search" id="buscador">
-            <ul id="lista"></ul>
+            <ul id="lista-insumos"></ul>
         </section>
-         
+
     </main>
 
     <footer id="aplicativo">
@@ -58,5 +60,4 @@
     </footer>
     <script src="app.js" defer></script>
 </body>
-
 </html>
