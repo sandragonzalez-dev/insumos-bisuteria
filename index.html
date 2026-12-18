@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insumos Bisutería</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>Margarita Triste</h1>
+        <p>Para almas nocturnas y días de sol</p>
+        <h2>Insumos de bisutería</h2>
+        <nav>
+            <a href="#registro">Registro</a>
+            <a href="#inventario">Inventario</a>
+        </nav>
+    </header>
+
+    <main>
+        <p>Ingresar mis insumos, me permite calcular el valor real del producto final.</p>
+
+        <section id="registro">
+            <h2>Registro</h2>
+            <h3 class="Categoría">Aretes</h3>
+            <h3 class="Categoría">Collares</h3>
+            <form id="form-insumo">
+                <label for="codigo">Código</label>
+                <input type="text" id="codigo" name="codigo" required>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <label for="categoria">Categoría</label>
+                <input type="text" id="categoría" name="categoria" required>
+                <label for="cantidad">Cantidad</label>
+                <input type="text" id="cantidad" name="cantidad" required>
+                <label for="costo">Costo</label>
+                <input type="text" id="costo" name="costo" required>
+                <label for="precio">Precio</label>
+                <input type="text" id="precio" name="precio" required>
+                <button type="submit" id="boton-agregar">Agregar</button>
+            </form>
+
+        </section>
+
+        <section id="inventario">
+            <h2>Inventario</h2>
+            <h3 class="categoría">Aretes</h3>
+            <h3 class="Categoría">Collares</h3>
+            <input type="search">
+            <ul id="lista"></ul>
+            <label for="codigo">Código del insumo</label>
+
+
+
+        </section>
+    </main>
+
+</body>
+
+</html>
