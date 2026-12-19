@@ -1,57 +1,43 @@
-# [Margarita Triste -Inventario de Insumos de Bisutería]
+# Margarita Triste - Inventario de Insumos de Bisutería
 
-<!-- Escribe aquí tu nombre y, si trabajas en pareja, el de tu pareja. -->
-Hecho por: [Sandra Milena González Echeverri]
+By: Sandra Milena González Echeverri
 
-## No Trabajo en pareja
+## El caso
 
-### Elizabeth Palacios
+### Persona usuaria
 
-<!-- Mi hija de 18 años, que tiene un emprendimiento de aretes y collares, artesanales, usabisutería y los hace con resina. Para el control de insumos y poder dar un precio real del producto final a sus clientes. Muchos de los productos son por encargo, por lo tanto no todos se llevan la misma cantidad de insumos y se debe dar un precio. -->
-<!-- Ejemplo: «Una persona que … y que hoy tiene que …». -->
+Una artesana que tiene un emprendimiento de aretes y collares hechos a mano con insumos de bisutería y resina, y que hoy necesita controlar el inventario de materiales para calcular el costo real de sus piezas personalizadas por encargo.
 
 ### Necesidad
 
-<!-- El aplicativo web  permite registrar y consultar los insumos de bisutería de Margarista Triste @_margaritatriste. Calcula el costo total invertido en cada material (cantidad x costo unitario) y descuenta lo que se utiliza en el proceso. -->
+El aplicativo web permite registrar y consultar los insumos de bisutería comprados para el taller, calculando automáticamente el costo total invertido en cada material (cantidad × costo unitario) y descontando las unidades que se utilizan en el proceso de elaboración.
 
 ### Las dos tareas
 
-<!-- Dos cosas que la persona puede hacer de principio a fin en tu página. Empieza cada una con un verbo. -->
-<!-- Ejemplo: 1. Encontrar … 2. Pedir … -->
-
-1.Registra
-2.Encontrar
+1. Registrar nuevas compras de insumos de bisutería con su código único, nombre, categoría, cantidad y costo unitario.
+2. Encontrar insumos existentes mediante el filtro en tiempo real y descontar unidades utilizadas para actualizar el inventario y el valor invertido.
 
 ## Cómo abrir y usar la página
 
-<!-- Abre el archivo index.html en cualquier navegador). -->
-<!-- Después, los pasos para hacer cada tarea. -->
+Puedes ingresar directamente desde el enlace publicado en GitHub Pages o abrir el archivo index.html con doble clic en cualquier navegador web moderno:
 
-## Capturas
-
-<!-- Una captura en celular (375 px) y otra en computador (1280 px). Guárdalas en una carpeta capturas/. -->
-<!-- Ejemplo: ![La página en el celular](capturas/celular.png) -->
+1. Para registrar un insumo: Completa los campos de la sección Registro (Código, Nombre, Categoría, Cantidad y Costo unitario) y pulsa el botón Agregar.
+2. Para consultar y descontar inventario: Escribe en el campo Buscar de la sección Inventario para filtrar por nombre, categoría o código, y pulsa el botón Usar 1 unidad en cada tarjeta cuando gastes material.
 
 ## Limitaciones conocidas
 
-<!-- No guarda datos. -->
-<!-- Si usas localStorage, escribe aquí que los datos solo quedan en ese navegador. -->
+• Los datos se mantienen únicamente en la memoria temporal del navegador durante la sesión activa (al recargar la página se restauran los 6 insumos ficticios iniciales).
+• El campo Código admite texto libre sin restricción de formato específico más allá de evitar duplicados.
 
 ## Estado de publicación
 
-<!-- Elige una y borra la otra. -->
-
-- Publicada en GitHub Pages: [https://sandragonzalez-dev.github.io/insumos-bisuteria/]
-
+• Publicada en GitHub Pages: https://sandragonzalez-dev.github.io/insumos-bisuteria/
 
 ## Uso de IA
 
-<!-- Una frase y el enlace al registro. Si no usaste IA, escríbelo. -->
-<!-- Ejemplo: «Usé IA en dos partes; el detalle está en IA.md». -->
-
-Detalle en [IA.md](IA.md).
+Usé un asistente de IA como apoyo para ajustar la paleta de colores, revisar sintaxis de HTML/CSS y estructurar la lógica en JavaScript; el detalle está en IA.md.
 
 ## Comprobación
 
-- Casos de prueba: [PRUEBAS.md](PRUEBAS.md)
-- Bitácora de depuración: [BITACORA.md](BITACORA.md)
+• Casos de prueba: PRUEBAS.md
+• Bitácora de depuración: BITACORA.md

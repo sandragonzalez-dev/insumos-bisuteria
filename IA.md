@@ -1,50 +1,90 @@
 # Registro de IA
 
-<!-- Si no usaste IA, borra todo lo de abajo y escribe: «No usé IA en este proyecto». -->
+**Reglas que seguí: compartí solo el fragmento necesario, sin datos personales ni contraseñas, y apliqué solo lo que puedo explicar.**
 
-Reglas que seguí: compartí solo el fragmento necesario, sin datos personales ni contraseñas, y apliqué solo lo que puedo explicar. La IA fue un apoyo para resolver dudas puntuales, revisar sintaxis, y estructurar el archivoapp.js (JavaScript)
+# Sugerencia 1 · Paleta de colores y tipografía en estilos.css
 
-## Sugerencia 1 · [parte del proyecto]
+**• Herramienta usada: Asistente de IA (Gemini).**
+• Pedí los códigos hexadecimales a partir de las muestras de color del logo de la marca: "Margarita Triste" y recomendaciones sobre cómo distribuirlos y alinear los campos del formulario en CSS.
 
-- **Paleta de colores y tipografía:**
-- **Resumen de lo que pedí:**
-  <!-- Pedí y usé códigos hexadecimales,usando el logo de Margarita Triste, tambén pedí después de haber organizado el CSS, le pedí una manera estética para que el proyecto tuviera más estética. -->
-- **Fragmento propuesto:**
-La paleta de colores
-#
-  ```
-  [pega aquí solo el código que te propusieron]
-  ```
+**• Fragmento propuesto:**css
 
-- **Explicación en mis palabras:**
-- **Decisión:** [Acepte la distribución de la paleta e hice los cambios]
-- **Motivo:** [Se veía más armoniosa la página]
-- **Cómo lo comprobé:**[En la página]
-**Revisión de semántica en html y css:**
-**Resumen de lo que pedí:**
-  <!-- Revisar el código que.Encontró etiquetas sin cerrar, for / id desajustados y errores de sintásis antes de validar en W3C. -->
-´[</footer>
+body {
+  background-color: #EAE0D2;
+  color: #241412;
+}
 
-<p id="mensaje-for"]
+header,
+footer {
+  background-color: #C8B6C8;
+}
 
-## Sugerencia 2 · [app.js]
+#registro,
+#inventario {
+  background-color: #F6F2EE;
+}
 
-- **Me ayudó a coreregir y estructurar el app.js en cuatro contenedores, para hacerlo más fácil y dinámico, también me propuso arreglar las array de objetos. Acepté sus observaciones y lo comprobé inválido, repetitivo y válido.en el navegador los cuatro casos de prueba obligatorio: vacío,   :**
-- **Resumen de lo que pedí:**
-  <!-- Pedí y usé códigos hexadecimales,usando el logo de Margarita Triste, tambén pedí después de haber organizado el CSS, le pedí una manera estética para que el proyecto tuviera más estética. -->
-- **Fragmento propuesto:**
-La paleta de colores
-#
-  ```
-  [pega aquí solo el código que te propusieron]
-  ```
+#boton-agregar {
+  background-color: #7E5A7B;
+  color: #F6F2EE;
+}
+**• Explicación IA:** Define una paleta cálida y con buen contraste usando crema para el fondo general, lavanda para el encabezado y pie de página, marfil para las tarjetas y malva para el botón principal, combinando tipografía serif en títulos y sans-serif en formularios.
 
-- **Explicación en mis palabras:**
-- **Decisión:** [Acepte la distribución de la paleta e hice los cambios]
-- **Motivo:** [Se veía más armoniosa la página]
-- **Cómo lo comprobé:**[En la página]
-**Revisión de semántica en html y css:**
-**Resumen de lo que pedí:**
+**• Decisión: aceptada con cambios**
+• Motivo: Mantuve los colores propuestos y ajusté manualmente los bordes redondeados (border-radius) y la alineación vertical en bloque de los label e input.
+• Cómo lo comprobé: Probé el contraste y la distribución visual en Google Chrome tanto en vista de escritorio (1280 px) como en vista móvil (375 px).
 
+# Sugerencia 2 · Revisión de estructura semántica en index.html y sintaxis en estilos.css
 
-<!-- Para otra sugerencia, copia la entrada completa y cambia el número. -->
+**• Herramienta usada: Asistente de IA (Gemini).**
+•Pedí revisar mi código escrito a mano para detectar etiquetas sin cerrar, atributos for/id desajustados y errores de sintaxis en CSS antes de validar en el W3C.
+**• Fragmento propuesto:html**
+<link rel="icon" href="data:,">
+
+#boton-agregar {
+  cursor: pointer;
+}
+
+#boton-agregar:hover {
+  background-color: #5C435A;
+}
+
+**• Explicación IA:** Corrige el cierre de llave faltante antes de la pseudoclase :hover en CSS y agrega un ícono vacío en el <head> del HTML para evitar que el navegador busque un favicon.ico inexistente.
+**• Decisión: aceptada con cambios**
+• Motivo: Aplicaba directamente a los errores puntuales que tenía mi archivo (como un cierre </footer> mal escrito, un id duplicado y comentarios HTML dentro del CSS).
+• Cómo lo comprobé: Verifiqué que el panel de Problemas de VS Code quedara en 0, revisé en Chrome DevTools que desaparecieran las advertencias y validé ambos archivos en los validadores del W3C.
+
+# Sugerencia 3 · Renderizado seguro y eventos dinámicos en app.js
+
+**• Herramienta usada: Asistente de IA (Gemini).**
+• Pedí guía para estructurar el arreglo inicial de 6 insumos, pintar las tarjetas de forma segura sin innerHTML, filtrar en tiempo real y validar el formulario.
+
+**• Fragmento propuesto:javascript**
+function renderizarInsumos(lista) {
+  listaInsumos.replaceChildren();
+
+  lista.forEach(function (insumo) {
+    const item = document.createElement("li");
+    const subtotal = calcularPrecio(insumo.costo, insumo.cantidad);
+
+    const titulo = document.createElement("strong");
+    titulo.textContent = insumo.nombre + " (" + insumo.codigo + ")";
+
+    const detalle = document.createElement("p");
+    detalle.textContent = "Categoría: " + insumo.categoria + " | Cantidad: " + insumo.cantidad + " | Costo c/u: $" + insumo.costo + " | Total: $" + subtotal;
+
+    const botonUsar = document.createElement("button");
+    botonUsar.type = "button";
+    botonUsar.textContent = "Usar 1 unidad";
+    botonUsar.dataset.codigo = insumo.codigo;
+
+    item.appendChild(titulo);
+    item.appendChild(detalle);
+    item.appendChild(botonUsar);
+    listaInsumos.appendChild(item);
+  });
+}
+**• Explicación IA:** Limpia el contenedor con replaceChildren(), recorre el arreglo con .forEach() y construye cada tarjeta y botón usando únicamente createElement y textContent, guardando el código del insumo en dataset.codigo para descontar unidades mediante delegación de eventos.
+**• Decisión: aceptada con cambios**
+• Motivo: Adapté la lógica a mis propios insumos de bisutería con códigos por categoría (ARE-01 a ARE-06) y la conecté con mi función calcularPrecio.
+• Cómo lo comprobé: Ejecuté en el navegador los cuatro casos de prueba obligatorios (vacío, válido, inválido y repetido), el filtro en tiempo real y el botón de consumo de unidades.
